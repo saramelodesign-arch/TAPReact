@@ -1,0 +1,35 @@
+.shopping-page {
+  display: flex;
+  justify-content: center;
+}
+
+.shopping-wrapper {
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem 1rem;
+}
+
+.shopping-wrapper h2 {
+  margin-bottom: 1.5rem;
+}
+
+.shopping-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.shopping-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.item-name {
+  text-transform: lowercase;
+}
+
+.item-qt {
+  opacity: 0.8;
+}

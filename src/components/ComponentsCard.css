@@ -1,0 +1,22 @@
+.c-card {
+  background: #1f2233;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.c-card:hover {
+  transform: scale(1.03);
+}
+
+.c-card h3 {
+  color: #61dafb;
+  margin: 0.6rem 0;
+}
+
+.c-card p {
+  font-size: 0.95rem;
+  color: #cfd6ff;
+}

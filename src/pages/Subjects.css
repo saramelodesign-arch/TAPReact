@@ -1,0 +1,46 @@
+.subjects-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 1rem;
+}
+
+.subjects-logos {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.subjects-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+  max-width: 520px;
+}
+
+.subjects-card {
+  background: #1f2340;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 0 20px rgba(97, 218, 251, 0.15);
+  text-align: center;
+}
+
+.subjects-card.center {
+  text-align: center;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.subject-result {
+  margin-top: 1rem;
+  color: #61dafb;
+  font-weight: 600;
+}

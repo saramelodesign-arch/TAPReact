@@ -1,0 +1,45 @@
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 4rem;
+}
+
+.login-card {
+  background-color: #1f2340;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 0 18px rgba(97, 218, 251, 0.25);
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.login-control {
+  margin-bottom: 1rem;
+}
+
+.login-control label {
+  display: block;
+  font-size: 0.75rem;
+  margin-bottom: 0.3rem;
+  color: #b6c6ff;
+}
+
+.login-control input {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #646cff;
+  background: #20263e;
+  color: #fff;
+}
+
+.login-actions {
+  margin-top: 1.5rem;
+  text-align: center;
+}

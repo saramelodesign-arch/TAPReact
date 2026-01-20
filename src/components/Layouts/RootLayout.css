@@ -1,0 +1,129 @@
+/* ===== RESET E BASE GLOBAL ===== */
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #141420;
+  color: #e8e8f0;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: clamp(1rem, 5vw, 2rem);
+  background: linear-gradient(90deg, #1f234b, #2b3070, #3b3f8a);
+  z-index: 100;
+}
+
+/* logos */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.nav-logo {
+  height: 34px;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo:hover {
+  transform: scale(1.1);
+}
+
+.site-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links a {
+  color: #d6dbff;
+  text-decoration: none;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #646cff;
+}
+
+/* ===== MAIN ===== */
+
+main {
+  margin-top: 70px;
+  padding: 2rem 1rem 4rem;
+  min-height: calc(100vh - 140px);
+  display: flex;
+  justify-content: center;
+}
+
+.content-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ===== FOOTER ===== */
+
+.footer {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  background: #1e1e2f;
+}
+
+/* ===== MODAL GLOBAL ===== */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #1f2340;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.starwars-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem auto;
+  max-width: 500px;
+  text-align: left;
+}
+
+.starwars-list li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
